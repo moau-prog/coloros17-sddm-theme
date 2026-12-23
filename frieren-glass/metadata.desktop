@@ -1,0 +1,15 @@
+[SddmGreeterTheme]
+Name=frieren-glass
+Description=Frosted glass SDDM theme (based on sddm-astronaut-theme by Keyitdev)
+Author=moau-prog
+Website=https://github.com/moau-prog/coloros17-sddm-theme
+License=GPL-3.0-or-later
+Type=sddm-theme
+Version=1.4
+ConfigFile=Themes/astronaut.conf
+Screenshot=Previews/preview.png
+MainScript=Main.qml
+TranslationsDirectory=translations
+Theme-Id=frieren-glass
+Theme-API=2.0
+QtVersion=6

@@ -1,0 +1,15 @@
+frieren-glass SDDM theme
+Copyright (C) 2026 moau-prog (https://github.com/moau-prog)
+
+Licensed under GPL-3.0-or-later with an attribution requirement under
+GPLv3 section 7(b) (see LICENSE and ADDITIONAL-TERMS.md).
+
+Copies, forks and modified versions must keep credit to moau-prog
+(https://github.com/moau-prog) in the source files, metadata.desktop
+and the on-screen credit (AuthorCredit.qml).
+
+Upstream:
+- sddm-astronaut-theme by Keyitdev (Copyright 2022-2025, GPL-3.0-or-later)
+  https://github.com/Keyitdev/sddm-astronaut-theme
+- Based on sddm-sugar-dark by MarianArlt
+  https://github.com/MarianArlt/sddm-sugar-dark
