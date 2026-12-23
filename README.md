@@ -1,4 +1,4 @@
-# frieren-glass
+# glass-theme
 
 A frosted glass SDDM login theme with a tall glass clock and a bouncy entrance,
 inspired by ColorOS 17. By [moau-prog](https://github.com/moau-prog).
