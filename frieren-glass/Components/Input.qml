@@ -16,7 +16,7 @@ Column {
     transform: Translate { id: slide; y: 40 }
     SequentialAnimation {
         running: true
-        PauseAnimation { duration: 120 }
+        PauseAnimation { duration: 440 }
         ParallelAnimation {
             NumberAnimation { target: inputContainer; property: "opacity"; to: 1; duration: 500 }
             NumberAnimation { target: slide; property: "y"; to: 0; duration: 800; easing.type: Easing.OutBack; easing.overshoot: 2.5 }

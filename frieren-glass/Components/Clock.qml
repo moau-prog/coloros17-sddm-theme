@@ -15,10 +15,13 @@ Column {
 
     opacity: 0
     transform: Translate { id: slide; y: 40 }
-    ParallelAnimation {
+    SequentialAnimation {
         id: intro
-        NumberAnimation { target: clock; property: "opacity"; to: 1; duration: 700; easing.type: Easing.OutCubic }
-        NumberAnimation { target: slide; property: "y"; to: 0; duration: 800; easing.type: Easing.OutBack; easing.overshoot: 2.5 }
+        PauseAnimation { duration: 300 }
+        ParallelAnimation {
+            NumberAnimation { target: clock; property: "opacity"; to: 1; duration: 700; easing.type: Easing.OutCubic }
+            NumberAnimation { target: slide; property: "y"; to: 0; duration: 800; easing.type: Easing.OutBack; easing.overshoot: 2.5 }
+        }
     }
 
     Image {
@@ -288,7 +291,7 @@ Column {
 
     // Keep the blurred copy aligned once the slide-in has finished
     Timer {
-        interval: 850
+        interval: 1150
         running: true
         onTriggered: clock.update()
     }
